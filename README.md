@@ -9,20 +9,15 @@ This repository contains a modern, conversion-focused static website for UVAS el
 - `archive/` - Folder containing previous design iterations (V1 and V2) for historical reference.
 - `20250917_Meet the Firms_KE_*.jpg` - Official event photography used throughout the layout.
 
-## 1) Editable Action Links
+## 1) General Interest Sign-Up
 
-Open `index.html` to update the call-to-action buttons in the bottom section. 
-Currently:
-- **Nomination Form:** Links to the active Microsoft Form.
-- **Voting Form:** Styled with a `.btn-disabled` class and an inactive href (`javascript:void(0)`) since voting is not open yet. Once voting opens, update the URL and delete the `btn-disabled` class to make it green and clickable.
+The action section in `index.html` currently links to a faculty advisor’s email. Once the general-interest form is available, replace the email link with the form URL and update the button text. The form should collect email addresses in a list both advisors can access. Share the separate midyear officer application directly with invited students.
 
 ## 2) Edit Content Sections
 
-In `index.html`, content is organized logically into semantic sections:
-
-- **Hero (`#top`):** The primary call to action, timeline status card, and background image integration. Update the academic year (e.g. 2026-2027) inside the subtitle `<p>`.
-- **About (`#about`):** The value proposition and benefits list, paired with an inline event photo.
-- **Roles (`#roles`):** Each position is a `<div class="role-card">...</div>` block. You can safely edit the `<h3>` titles and `<ul>` duties without breaking the grid structure.
+- **Hero (`#top`)** introduces the society and explains when the new structure takes effect.
+- **About (`#about`)** describes what students can do with the society.
+- **Officer structure (`#roles`)** lists the executive committee and its responsibilities.
 
 ## 3) Analytics Integration
 
@@ -45,4 +40,3 @@ Moving forward, simply running `git push` from your terminal will trigger Vercel
 
 - The site is fully static (no backend/database required).
 - The hero section uses `20250917_Meet the Firms_KE_0164.jpg` as the background natively mapped inside `styles.css`.
-- If your forms require Microsoft authentication, keep the on-page login note in the HTML.
